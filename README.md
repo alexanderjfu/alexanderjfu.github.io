@@ -77,4 +77,4 @@ I am also a classical pianist.
 ### [Photos](photos.md)
 
 ---
-alex17fu@student.ubc.ca | [Twitter](https://x.com/aleeexfu?lang=en) | [Instagram](https://www.instagram.com/alexanderjfu_/) | [LinkedIn](https://www.linkedin.com/in/alexander-fu-7b496020b/)
+alex17fu@student.ubc.ca | [LinkedIn](https://www.linkedin.com/in/alexander-fu-7b496020b/)
